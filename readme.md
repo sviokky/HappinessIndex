@@ -1,7 +1,7 @@
 # In Search for Happiness
 
 A simple Streamlit app that visualizes happiness data using interactive scatter plots.
-
+My version on course project.
 ## Features
 - Load data from `happy.csv`
 - Choose X and Y axis dynamically
